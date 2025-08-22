@@ -14,7 +14,7 @@
 ```bash
 # 1. Clone and setup
 git clone <your-repo-url>
-cd nba_comparison/gcp
+cd gcp
 
 # 2. Set your GCP project
 export GCP_PROJECT_ID="your-project-id"
@@ -43,7 +43,7 @@ Local Data → Cloud DB → ML Models → Web Interface
 ### **Step 1: Clone and Setup**
 ```bash
 git clone <your-repo-url>
-cd nba_comparison/gcp
+cd gcp
 ```
 
 ### **Step 2: Install Dependencies**
